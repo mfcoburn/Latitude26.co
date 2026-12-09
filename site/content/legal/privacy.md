@@ -49,7 +49,7 @@ If you opt in to receive text messages from Latitude 26 Medical LLC, we collect 
 
 We will not sell or share mobile information, including text messaging originator opt-in data and consent, with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
 
-Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP or contact us at info@latitude26.co or +1-888-238-3951 for assistance. Carriers are not liable for delayed or undelivered messages.
+Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP or contact us at support@latitude26.co or +1-888-238-3951 for assistance. Carriers are not liable for delayed or undelivered messages.
 
 ## Cookies and Tracking Technologies
 
