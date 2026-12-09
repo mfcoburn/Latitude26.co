@@ -45,7 +45,8 @@ The categories above exclude text messaging originator opt-in data and consent; 
 
 ## Text Messaging (SMS)
 
-If you opt in to receive text messages from Latitude 26, we collect your mobile phone number and a record of your consent. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.
+If you opt in to receive text messages from Latitude 26, we collect your mobile phone number and a record of your consent. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
+
 Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for assistance.
 
 ## Cookies and Tracking Technologies
