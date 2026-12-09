@@ -2,7 +2,7 @@
 title: Privacy Policy
 ---
 
-Effective Date: September 1, 2026
+Effective Date: December 9, 2026
 
 This Privacy Policy describes how Latitude 26 Medical LLC ("Latitude 26," "we," "us," or "our") collects, uses, and protects information gathered through our website and in the course of providing concierge medical services. This policy governs information collected through the Site. Information collected in the course of the clinical, provider–patient relationship is governed separately by our HIPAA Notice of Privacy Practices.
 
@@ -40,6 +40,13 @@ We may share information in the following limited circumstances:
 - **Legal requirements.** When required by law, regulation, legal process, or governmental request.
 - **Protection of rights.** When we believe disclosure is necessary to protect our rights, your safety, or the safety of others.
 - **Business transfers.** In connection with a merger, acquisition, financing, or sale of assets.
+
+The categories above exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.
+
+## Text Messaging (SMS)
+
+If you opt in to receive text messages from Latitude 26, we collect your mobile phone number and a record of your consent. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.
+Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for assistance.
 
 ## Cookies and Tracking Technologies
 
