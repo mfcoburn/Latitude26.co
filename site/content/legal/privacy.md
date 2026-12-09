@@ -47,7 +47,7 @@ The categories above exclude text messaging originator opt-in data and consent; 
 
 If you opt in to receive text messages from Latitude 26 Medical LLC, we collect your mobile phone number and a record of your consent. Messages may include responses to your inquiries, appointment scheduling and reminders, and membership communications.
 
-We will not sell or share mobile information, including text messaging originator opt-in data and consent, with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
+We will not sell or share mobile information, including text messaging originator opt-in data and consent, with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. We do not share or sell SMS opt-in data or consent with any third parties for marketing purposes.
 
 Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP or contact us at support@latitude26.co or +1-888-238-3951 for assistance. Carriers are not liable for delayed or undelivered messages.
 
