@@ -18,7 +18,7 @@ form:
   success_message: Thank you. Your inquiry has been received. We will be in touch personally.
   privacy_note: >-
     Your inquiry is reviewed by Latitude 26 and is subject to our Privacy
-    Policy. We do not sell your personal information.
+    Policy.
 sections:
   - heading: What happens next
     body: |

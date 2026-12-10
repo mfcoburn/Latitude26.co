@@ -38,8 +38,6 @@ We use the information we collect to:
 - Comply with applicable legal obligations; and
 - Protect the rights, property, and safety of Latitude 26, our members, and others.
 
-We do not sell your personal information.
-
 ## How We Share Information
 
 We may share information in the following limited circumstances:
