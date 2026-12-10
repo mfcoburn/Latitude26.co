@@ -18,4 +18,5 @@ export const LEGAL_NAV = [
   { href: '/legal/privacy', label: 'Privacy Policy' },
   { href: '/legal/terms', label: 'Terms of Use' },
   { href: '/legal/hipaa-notice', label: 'HIPAA Notice' },
+  { href: '/legal/sms-terms', label: 'SMS Terms' },
 ];
