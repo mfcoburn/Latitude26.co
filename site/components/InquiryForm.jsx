@@ -100,6 +100,11 @@ export default function InquiryForm({ copy }) {
         </button>
       </div>
 
+      <p className="form-note">
+        See our <a href="/legal/privacy">Privacy Policy</a> and{' '}
+        <a href="/legal/sms-terms">SMS Terms</a>.
+      </p>
+
       <p
         className={status.error ? 'form-message error' : 'form-message'}
         role="status"
