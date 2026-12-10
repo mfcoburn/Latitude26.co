@@ -20,6 +20,14 @@ Latitude 26 Medical LLC is a Florida limited liability company providing members
 
 **Health information.** We do not intend for the Site's general inquiry forms to collect detailed health information, and we ask that you not submit sensitive medical details through the website's contact forms. Health information collected in the course of your care as a member is addressed in our HIPAA Notice of Privacy Practices.
 
+## Text Messaging (SMS)
+
+If you opt in to receive text messages from Latitude 26 Medical LLC, we collect your mobile phone number and a record of your consent. Messages may include responses to your inquiries, appointment scheduling and reminders, and membership communications.
+
+We will not sell or share mobile information, including text messaging originator opt-in data and consent, with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. We do not share or sell SMS opt-in data or consent with any third parties for marketing purposes.
+
+Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP or contact us at support@latitude26.co or +1-888-238-3951 for assistance. Carriers are not liable for delayed or undelivered messages.
+
 ## How We Use Information
 
 We use the information we collect to:
@@ -36,20 +44,12 @@ We do not sell your personal information.
 
 We may share information in the following limited circumstances:
 
-- **Service providers.** With third-party vendors who perform services on our behalf (for example, website hosting, technology, and communications platforms), subject to appropriate confidentiality obligations.
+- **Service providers.** With third-party vendors who perform services on our behalf (for example, website hosting, technology, and communications platforms), subject to appropriate confidentiality obligations. This excludes SMS opt-in data and consent, which is never shared.
 - **Legal requirements.** When required by law, regulation, legal process, or governmental request.
 - **Protection of rights.** When we believe disclosure is necessary to protect our rights, your safety, or the safety of others.
-- **Business transfers.** In connection with a merger, acquisition, financing, or sale of assets.
+- **Business transfers.** In connection with a merger, acquisition, financing, or sale of assets. This excludes SMS opt-in data and consent, which is never shared.
 
 The categories above exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.
-
-## Text Messaging (SMS)
-
-If you opt in to receive text messages from Latitude 26 Medical LLC, we collect your mobile phone number and a record of your consent. Messages may include responses to your inquiries, appointment scheduling and reminders, and membership communications.
-
-We will not sell or share mobile information, including text messaging originator opt-in data and consent, with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. We do not share or sell SMS opt-in data or consent with any third parties for marketing purposes.
-
-Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP or contact us at support@latitude26.co or +1-888-238-3951 for assistance. Carriers are not liable for delayed or undelivered messages.
 
 ## Cookies and Tracking Technologies
 
